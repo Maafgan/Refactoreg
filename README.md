@@ -1,0 +1,2 @@
+# Refactoreg
+Example of refactoring
